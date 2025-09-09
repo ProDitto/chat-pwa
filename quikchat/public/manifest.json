@@ -1,0 +1,36 @@
+{
+  "name": "QuikChat",
+  "short_name": "QuikChat",
+  "description": "Real-time chat and games PWA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1f2937",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["social", "entertainment"],
+  "shortcuts": [
+    {
+      "name": "Chat",
+      "short_name": "Chat",
+      "description": "Start a new chat",
+      "url": "/chat"
+    },
+    {
+      "name": "Games",
+      "short_name": "Games",
+      "description": "Play games with friends",
+      "url": "/games"
+    }
+  ]
+}
